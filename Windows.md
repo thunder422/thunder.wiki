@@ -1,4 +1,4 @@
-Note the following steps require the **MinGW-W64**, **CMake** and **Git** be installed (see the [Windows Tools](Tools-Windows) page). Start the MinGW-W64-64bit command window (Start menu under MinGW-W64, tap the Windows meta key and start typing "mingw" and it should be presented).
+Note the following steps require the **MinGW-W64**, **CMake** and **Git** be installed (see the [Windows Tools](Windows-Tools) page). Start the MinGW-W64-64bit command window (Start menu under MinGW-W64, tap the Windows meta key and start typing "mingw" and it should be presented).
 
 #### Building
 
