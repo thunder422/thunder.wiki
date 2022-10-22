@@ -2,7 +2,7 @@ Welcome to the Thunder wiki!
 
 ## Purpose
 
-To create a simple programming environment for learning programming. This was the intention of the Interactive BASIC Compiler Project [IBCP](../ibcp), but that project became complicated trying to implement the GUI using the Qt framework. The Incremental BASIC Compiler Experiment [IBCX](../ibcx) was intended another time to just implement a library with all of the interactive compiler code that could be used to implement some type of user interface using it.
+To create a simple programming environment for learning programming. This was the intention of the Interactive BASIC Compiler Project [IBCP](../../../ibcp), but that project became complicated trying to implement the GUI using the Qt framework. The Incremental BASIC Compiler Experiment [IBCX](../../../ibcx) was intended another time to just implement a library with all of the interactive compiler code that could be used to implement some type of user interface using it.
 
 This project goes in a different direction and instead of implementing yet another variation of BASIC, a brand new language will be created named Thunder, which will start with taking ideas from the original BASIC, Dartmouth BASIC specified [here](https://www.dartmouth.edu/basicfifty/commands.html), but with one very important difference - there will be no line numbers or GOTO statements in the Thunder programming language.
 
