@@ -1,4 +1,4 @@
-# Thunder Programming Language Proposal
+# Proposed Thunder Programming Language
 
 This page surveys the original [Dartmouth BASIC](https://www.dartmouth.edu/basicfifty/commands.html) to show the differences with the proposed specification for Thunder subject to change as the language is implemented. Text in *italics* indicates parts of the proposed specification that are ideas. Dartmouth BASIC consisted of around fifteen statement types, five arithmetic operations, ten arithmetic functions, variables and arrays. Thunder will be a BASIC-like language, but will not be considered a BASIC variation. This will allow improvements over BASIC when appropriate. As the Thunder language is implemented, the [Specification](Specification) page will be updated.
 
