@@ -10,7 +10,7 @@ The initial Thunder programming environment will be a simple terminal applicatio
 
 ## Testing
 
-The [Catch2](https://github.com/catchorg/Catch2) unit test platform is being used for developing tests. Catch is easy to use. The programs will be created under CMake and run with CTest. Coverage tools are being utilized to insure that 100% of the code is being tested. The unit tests will also serve as documentation on user of the code.
+The [Catch2](https://github.com/catchorg/Catch2) unit test platform is being used for developing tests. Catch is easy to use. The programs are created under CMake and run with CTest. Coverage tools are being utilized to insure that 100% of the code is being tested. The unit tests will also serve as documentation on user of the code.
 
 ## Status
 
