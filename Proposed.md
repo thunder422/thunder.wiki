@@ -180,4 +180,10 @@ Dartmouth BASIC defined ten arithmetic functions including SIN, COS, TAN, ATN, E
 
 ---
 
+# Console
+
+The Thunder programmer language will be interacted through a console similar to the early BASICs.  Implementing a console is much easier than a graphical user interface (GUI).  The early BASICs supported a number of commands for editing a problem including LIST, NEW, RUN, EDIT, etc.  To simplify the implementation, the Thunder console will support simply one-letter commands like the *Bug ROMs of early micro-computers (predating personal computers).  
+
+---
+
 [Home](../wiki)

@@ -12,7 +12,15 @@ print [expression]
 
 ## Expressions
 
-Expressions are used to calculate the results of numerical expressions.  Currently expressions only consist of a single numerical floating point constant.
+Expressions are used to calculate the results of numerical expressions.  Currently expressions only consist of a single unary expression.
+
+##### Unary Expressions
+
+A unary expression consist of zero or more unary operators followed by a numerical floating point constant:
+
+```basic
+[unary-operators]constant
+```
 
 ##### Constants
 
@@ -26,7 +34,25 @@ A numerical constant starts with an option minus sign (a plus sign is not allow)
 
 ## Operators
 
-*Not yet implemented*
+#### Unary Operators
+
+Unary operators operate a single operand and precede that operand.  The following unary operators are supported:
+
+`-` negate operator
+
+### Binary Operators
+
+Binary operators operate two operands on either side of the operator.
+
+`+` add operator
+
+### Operator Precedence
+
+Operators have the following precedences, in order from highest to lowest:
+
+`-` negate operator
+
+`+` add operator
 
 ## Variables
 
@@ -41,5 +67,19 @@ A numerical constant starts with an option minus sign (a plus sign is not allow)
 *Not yet implemented*
 
 ---
+
+## Console
+
+The Thunder programmer language is interacted with a console similar to the early BASICs.  The Thunder console supports simply one-letter commands.  The following commands are currently implements:
+
+`i[line-number]` Insert lines into the program, if no line number if specified, insert starts at the last line inserted, or at the end of the program (before the `end` statement) if the first command.  Entering a blank line exists the insert command.
+
+`l` Lists the program.
+
+`r` Runs the program.
+
+`q` Quits the Thunder console.
+
+------
 
 [Home](../wiki)

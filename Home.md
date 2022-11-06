@@ -14,7 +14,7 @@ The [Catch2](https://github.com/catchorg/Catch2) unit test platform is being use
 
 ## Status
 
-The initial goal was to stand up a very rudimentary programming environment with the bare minimum programming language. This includes the ability to enter, list and run program statements. Implemented statements include a simple PRINT (single constant) and END statements.
+A very rudimentary programming environment has been created with a bare minimum programming language.  This includes the ability to enter, list and run program statements.  Implemented statements include a simple `print` statement supporting a single expression and an `end` statement.  Expressions are currently being implemented.
 
 ## More Information
 
