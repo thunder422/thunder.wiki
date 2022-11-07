@@ -172,7 +172,7 @@ Dartmouth BASIC variables hold floating point values and the names consisted of 
 
 Dartmouth BASIC supported the add, subtract, multiple, divide, and exponentiation. Though not indicated it also appears to support negation (unary minus). It also support six relational operations, but it appears these were only in IF statements.
 
-Thunder will initially support the five arithmetic operations along with negation and modulo, the six relational operations, along with the the logical operations not, and and or. Thunder will also allow the relational operations to be used in any expression and return 1.0 when true and 0.0 when false. The and and or logical operations will act as short circuit when the result of the final operation is determined (like the C++ equivalent operators).
+Thunder will initially support the five arithmetic operations along with negation and modulo, the six relational operations, along with the the logical operations not, and and or. Thunder will also allow the relational operations to be used in any expression and return 1.0 when true and 0.0 when false. The and and or logical operations will act as short circuit when the result of the final operation is determined (like the C++ equivalent operators).  Unlike many BASICs, all Thunder operators will be symbols and not characters (e.g. MOD, AND, OR, NOT, etc.)
 
 # Arithmetic Functions
 

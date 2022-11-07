@@ -42,17 +42,29 @@ Unary operators operate a single operand and precede that operand.  The followin
 
 ### Binary Operators
 
-Binary operators operate two operands on either side of the operator.
+Binary operators operate two operands on either side of the operator.  The following binary operators are supported
+
+`^` exponentiation operator
+
+`*` multiply operator
+
+`/` divide operator
 
 `+` add operator
+
+`-` subtract operator
 
 ### Operator Precedence
 
 Operators have the following precedences, in order from highest to lowest:
 
-`-` negate operator
+`^` exponentiation
 
-`+` add operator
+`-` negate
+
+`*` multiply   `/` divide
+
+`+` add   `-` subtract
 
 ## Variables
 
