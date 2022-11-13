@@ -16,10 +16,11 @@ Expressions are used to calculate the results of numerical expressions.  Current
 
 ##### Unary Expressions
 
-A unary expression consist of zero or more unary operators followed by a numerical floating point constant:
+A unary expression consist of zero or more unary operators followed by a numerical floating point constant or an expression surrounded by parentheses:
 
 ```basic
 [unary-operators]constant
+(expression)
 ```
 
 ##### Constants
@@ -50,6 +51,10 @@ Binary operators operate two operands on either side of the operator.  The follo
 
 `/` divide operator
 
+`%` modulo operator (remainder of division of the two operands)
+
+`\` integer divide operator (result is truncated to an integer)
+
 `+` add operator
 
 `-` subtract operator
@@ -62,9 +67,41 @@ Operators have the following precedences, in order from highest to lowest:
 
 `-` negate
 
-`*` multiply   `/` divide
+`*` multiply   `/` divide   `%` modulo   `\` integer divide
 
 `+` add   `-` subtract
+
+### Parentheses
+
+Parentheses are used to alter the normal precedence of operators.  For this expression:
+
+```basic
+1.23 + 2.34 * 3.45
+```
+
+The multiplication will be performed before the addition because the multiply operator has higher precedence than the add operator.  To perform the addition first, that part of the expression is surrounded by parentheses:
+
+```basic
+(1.23 + 2.34) * 3.45
+```
+
+Note that parentheses entered that are not needed will be removed from the expression, for example:
+
+```basic
+(1.23 * 2.34) + 3.45
+```
+
+Because multiplication is higher precedence than addition, the parentheses are not needed, therefore this expression will become:
+
+```basic
+1.23 * 2.34 + 3.45
+```
+
+Operations at the same precedence are performed from left to right.  Parentheses are  needed to alter this order, for example:
+
+```basic
+1.23 + (2.34 - 3.45)
+```
 
 ## Variables
 
