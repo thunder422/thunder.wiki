@@ -102,7 +102,9 @@ The following math functions are supported:
 
 `abs` absolute value of argument (positive value of argument)
 
-`int`  largest whole integer in argument
+`int` largest whole integer in argument
+
+`rnd` random number scaled by argument (0 for last random number)
 
 `sgn`  signum of argument (1 for positive, 0 for zero, and -1 for negative)
 
@@ -119,6 +121,10 @@ The following math functions are supported:
 `tan` tangent of radians argument
 
 `atn` arc-tangent of argument (result in radians, inverse of `tan`)
+
+##### Random Numbers
+
+The `rnd` function is different from the other math functions in that the argument is optional.  Without an argument, `rnd` returns a value from 0 (inclusive) to 1 (exclusive).  As a convenience, since a random value is usually scaled (multiplied by a value), the `rnd` function will scale the random value by its argument.  However, an argument of zero will return the last random value generated.  Each time the program is run, Thunder will generate the same sequence of random numbers.
 
 ### Operators
 
