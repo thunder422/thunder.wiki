@@ -180,6 +180,10 @@ The Thunder programming language is interacted with a console similar to the ear
 
 `i[line-number]` Insert lines into the program, if no line number if specified, insert starts at the last line inserted, or at the end of the program (before the `end` statement) if the first command.  Entering a blank line exists the insert command.
 
+`line-number[i]` Start inserting lines at line number, the `i` command is optional.
+
+`line-number statement` Inserts statement at line number and enters insert mode after this line (a space is not required after the line number.
+
 `l` Lists the program.
 
 `r` Runs the program.
